@@ -1,0 +1,354 @@
+[
+  {
+    "line": 1,
+    "elements": [
+      {
+        "line": 2,
+        "name": "",
+        "description": "",
+        "type": "background",
+        "keyword": "Background",
+        "steps": [
+          {
+            "result": {
+              "duration": 2642590400,
+              "status": "passed"
+            },
+            "line": 3,
+            "name": "User launch the Browser",
+            "match": {
+              "location": "DataNewAdded.user_launch_the_Browser()"
+            },
+            "keyword": "Given "
+          }
+        ]
+      },
+      {
+        "start_timestamp": "2026-03-01T15:27:29.501Z",
+        "before": [
+          {
+            "result": {
+              "duration": 2288800,
+              "status": "passed"
+            },
+            "match": {
+              "location": "HooksClass.bfMethodAll1Scenario()"
+            }
+          },
+          {
+            "result": {
+              "duration": 234300,
+              "status": "passed"
+            },
+            "match": {
+              "location": "HooksClass.bfMethodAll2Scenario()"
+            }
+          },
+          {
+            "result": {
+              "duration": 237100,
+              "status": "passed"
+            },
+            "match": {
+              "location": "HooksClass.bfMethod3AllScenario()"
+            }
+          },
+          {
+            "result": {
+              "duration": 832400,
+              "status": "passed"
+            },
+            "match": {
+              "location": "HooksClass.bfClassMethodAllScenario()"
+            }
+          }
+        ],
+        "line": 5,
+        "name": "User Enter the emailiD and invalid Password in tag",
+        "description": "",
+        "id": "to-validate-the-multiple-datatable-login-function;user-enter-the-emailid-and-invalid-password-in-tag",
+        "after": [
+          {
+            "result": {
+              "duration": 187200,
+              "status": "passed"
+            },
+            "match": {
+              "location": "HooksClass.afClassMethodAllScenerio()"
+            }
+          },
+          {
+            "result": {
+              "duration": 1413400,
+              "status": "passed"
+            },
+            "match": {
+              "location": "HooksClass.bfMethod4AllScenario()"
+            }
+          },
+          {
+            "result": {
+              "duration": 183700,
+              "status": "passed"
+            },
+            "match": {
+              "location": "HooksClass.bfMethodAll5Scenario()"
+            }
+          },
+          {
+            "result": {
+              "duration": 126900,
+              "status": "passed"
+            },
+            "match": {
+              "location": "HooksClass.bfMethodAllScenario()"
+            }
+          }
+        ],
+        "type": "scenario",
+        "keyword": "Scenario",
+        "steps": [
+          {
+            "result": {
+              "error_message": "org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {\"method\":\"css selector\",\"selector\":\"#email\"}\n  (Session info: chrome\u003d145.0.7632.117)\nFor documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception\nBuild info: version: \u00274.21.0\u0027, revision: \u002779ed462ef4\u0027\nSystem info: os.name: \u0027Windows 10\u0027, os.arch: \u0027amd64\u0027, os.version: \u002710.0\u0027, java.version: \u002721.0.9\u0027\nDriver info: org.openqa.selenium.chrome.ChromeDriver\nCommand: [70bf723eebf6eba4238083994a12265d, findElement {using\u003did, value\u003demail}]\nCapabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 145.0.7632.117, chrome: {chromedriverVersion: 145.0.7632.117 (de4e5d6e13b..., userDataDir: C:\\Users\\hp\\AppData\\Local\\T...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50222}, goog:processID: 13020, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:50222/devtoo..., se:cdpVersion: 145.0.7632.117, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}\nSession ID: 70bf723eebf6eba4238083994a12265d\r\n\tat java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)\r\n\tat java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)\r\n\tat java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)\r\n\tat org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)\r\n\tat org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)\r\n\tat org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)\r\n\tat org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)\r\n\tat org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)\r\n\tat org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)\r\n\tat org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:518)\r\n\tat org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)\r\n\tat org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:66)\r\n\tat org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:355)\r\n\tat org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:349)\r\n\tat org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)\r\n\tat org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)\r\n\tat jdk.proxy2/jdk.proxy2.$Proxy21.sendKeys(Unknown Source)\r\n\tat org.base.BaseClassData.send(BaseClassData.java:55)\r\n\tat org.step.DataTableList.user_enter_the_USENAME_and_PASSWORD(DataTableList.java:26)\r\n\tat ✽.User enter the USENAME and PASSWORD(file:src/test/resources/FeatureFileFolder/DataTable1.feature:6)\r\n",
+              "duration": 163564800,
+              "status": "failed"
+            },
+            "line": 6,
+            "name": "User enter the USENAME and PASSWORD",
+            "match": {
+              "location": "DataTableList.user_enter_the_USENAME_and_PASSWORD(DataTable)"
+            },
+            "rows": [
+              {
+                "cells": [
+                  "javadata1@123",
+                  "java12@yahoo",
+                  "Rajkumar",
+                  "Kanmani"
+                ]
+              }
+            ],
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 1334400,
+              "status": "skipped"
+            },
+            "line": 8,
+            "name": "User Click the login button",
+            "match": {
+              "location": "StepDefinition.user_Click_the_login_button()"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 251400,
+              "status": "skipped"
+            },
+            "line": 9,
+            "name": "User should be in invalid Credential page",
+            "match": {
+              "location": "StepDefinition.user_should_be_in_invalid_Credential_page()"
+            },
+            "keyword": "Then "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@data3"
+          }
+        ]
+      }
+    ],
+    "name": "To validate the Multiple Datatable Login function",
+    "description": "",
+    "id": "to-validate-the-multiple-datatable-login-function",
+    "keyword": "Feature",
+    "uri": "file:src/test/resources/FeatureFileFolder/DataTable1.feature",
+    "tags": []
+  },
+  {
+    "line": 1,
+    "elements": [
+      {
+        "line": 2,
+        "name": "",
+        "description": "",
+        "type": "background",
+        "keyword": "Background",
+        "steps": [
+          {
+            "result": {
+              "duration": 2038352900,
+              "status": "passed"
+            },
+            "line": 3,
+            "name": "User launch the Browser",
+            "match": {
+              "location": "DataNewAdded.user_launch_the_Browser()"
+            },
+            "keyword": "Given "
+          }
+        ]
+      },
+      {
+        "start_timestamp": "2026-03-01T15:27:32.399Z",
+        "before": [
+          {
+            "result": {
+              "duration": 90300,
+              "status": "passed"
+            },
+            "match": {
+              "location": "HooksClass.bfMethodAll1Scenario()"
+            }
+          },
+          {
+            "result": {
+              "duration": 109300,
+              "status": "passed"
+            },
+            "match": {
+              "location": "HooksClass.bfMethodAll2Scenario()"
+            }
+          },
+          {
+            "result": {
+              "duration": 65900,
+              "status": "passed"
+            },
+            "match": {
+              "location": "HooksClass.bfMethod3AllScenario()"
+            }
+          },
+          {
+            "result": {
+              "duration": 42100,
+              "status": "passed"
+            },
+            "match": {
+              "location": "HooksClass.bfClassMethodAllScenario()"
+            }
+          }
+        ],
+        "line": 5,
+        "name": "User Enter the emailiD and invalid Password in map",
+        "description": "",
+        "id": "to-validate-the-multiple-datatable-login-function;user-enter-the-emailid-and-invalid-password-in-map",
+        "after": [
+          {
+            "result": {
+              "duration": 65000,
+              "status": "passed"
+            },
+            "match": {
+              "location": "HooksClass.afClassMethodAllScenerio()"
+            }
+          },
+          {
+            "result": {
+              "duration": 34000,
+              "status": "passed"
+            },
+            "match": {
+              "location": "HooksClass.bfMethod4AllScenario()"
+            }
+          },
+          {
+            "result": {
+              "duration": 24800,
+              "status": "passed"
+            },
+            "match": {
+              "location": "HooksClass.bfMethodAll5Scenario()"
+            }
+          },
+          {
+            "result": {
+              "duration": 25400,
+              "status": "passed"
+            },
+            "match": {
+              "location": "HooksClass.bfMethodAllScenario()"
+            }
+          }
+        ],
+        "type": "scenario",
+        "keyword": "Scenario",
+        "steps": [
+          {
+            "result": {
+              "error_message": "org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {\"method\":\"css selector\",\"selector\":\"#email\"}\n  (Session info: chrome\u003d145.0.7632.117)\nFor documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception\nBuild info: version: \u00274.21.0\u0027, revision: \u002779ed462ef4\u0027\nSystem info: os.name: \u0027Windows 10\u0027, os.arch: \u0027amd64\u0027, os.version: \u002710.0\u0027, java.version: \u002721.0.9\u0027\nDriver info: org.openqa.selenium.chrome.ChromeDriver\nCommand: [dc97c2b85da052d445fb68e89f1574fd, findElement {using\u003did, value\u003demail}]\nCapabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 145.0.7632.117, chrome: {chromedriverVersion: 145.0.7632.117 (de4e5d6e13b..., userDataDir: C:\\Users\\hp\\AppData\\Local\\T...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50239}, goog:processID: 7216, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:50239/devtoo..., se:cdpVersion: 145.0.7632.117, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}\nSession ID: dc97c2b85da052d445fb68e89f1574fd\r\n\tat java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)\r\n\tat java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)\r\n\tat java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)\r\n\tat org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)\r\n\tat org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)\r\n\tat org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)\r\n\tat org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)\r\n\tat org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)\r\n\tat org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)\r\n\tat org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:518)\r\n\tat org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)\r\n\tat org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:66)\r\n\tat org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:355)\r\n\tat org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:349)\r\n\tat org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)\r\n\tat org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)\r\n\tat jdk.proxy2/jdk.proxy2.$Proxy21.sendKeys(Unknown Source)\r\n\tat org.base.BaseClassData.send(BaseClassData.java:55)\r\n\tat org.step.DataTableList.user_enter_the_data_email_and_password(DataTableList.java:75)\r\n\tat ✽.User enter the data email and password(file:src/test/resources/FeatureFileFolder/DataTableMap.feature:6)\r\n",
+              "duration": 123142200,
+              "status": "failed"
+            },
+            "line": 6,
+            "name": "User enter the data email and password",
+            "match": {
+              "location": "DataTableList.user_enter_the_data_email_and_password(DataTable)"
+            },
+            "rows": [
+              {
+                "cells": [
+                  "Username",
+                  "Arafa123"
+                ]
+              },
+              {
+                "cells": [
+                  "password",
+                  "234544"
+                ]
+              },
+              {
+                "cells": [
+                  "email",
+                  "selenium123"
+                ]
+              }
+            ],
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 676200,
+              "status": "skipped"
+            },
+            "line": 11,
+            "name": "User Click the login button",
+            "match": {
+              "location": "StepDefinition.user_Click_the_login_button()"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 299500,
+              "status": "skipped"
+            },
+            "line": 12,
+            "name": "User should be in invalid Credential page",
+            "match": {
+              "location": "StepDefinition.user_should_be_in_invalid_Credential_page()"
+            },
+            "keyword": "Then "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@data3"
+          }
+        ]
+      }
+    ],
+    "name": "To validate the Multiple Datatable Login function",
+    "description": "",
+    "id": "to-validate-the-multiple-datatable-login-function",
+    "keyword": "Feature",
+    "uri": "file:src/test/resources/FeatureFileFolder/DataTableMap.feature",
+    "tags": []
+  }
+]

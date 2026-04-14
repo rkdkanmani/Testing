@@ -1,0 +1,176 @@
+[
+  {
+    "line": 1,
+    "elements": [
+      {
+        "line": 2,
+        "name": "",
+        "description": "",
+        "type": "background",
+        "keyword": "Background",
+        "steps": [
+          {
+            "result": {
+              "status": "undefined"
+            },
+            "line": 3,
+            "name": "User launch the Browser",
+            "match": {},
+            "keyword": "Given "
+          }
+        ]
+      },
+      {
+        "start_timestamp": "2026-03-01T16:50:43.134Z",
+        "line": 5,
+        "name": "User Enter the emailiD and invalid Password in tag",
+        "description": "",
+        "id": "to-validate-the-multiple-datatable-login-function;user-enter-the-emailid-and-invalid-password-in-tag",
+        "type": "scenario",
+        "keyword": "Scenario",
+        "steps": [
+          {
+            "result": {
+              "status": "undefined"
+            },
+            "line": 6,
+            "name": "User enter the USENAME and PASSWORD",
+            "match": {},
+            "rows": [
+              {
+                "cells": [
+                  "javadata1@123",
+                  "java12@yahoo",
+                  "Rajkumar",
+                  "Kanmani"
+                ]
+              }
+            ],
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "status": "undefined"
+            },
+            "line": 8,
+            "name": "User Click the login button",
+            "match": {},
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "status": "undefined"
+            },
+            "line": 9,
+            "name": "User should be in invalid Credential page",
+            "match": {},
+            "keyword": "Then "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@data3"
+          }
+        ]
+      }
+    ],
+    "name": "To validate the Multiple Datatable Login function",
+    "description": "",
+    "id": "to-validate-the-multiple-datatable-login-function",
+    "keyword": "Feature",
+    "uri": "file:src/test/resources/FeatureFileFolder/DataTable1.feature",
+    "tags": []
+  },
+  {
+    "line": 1,
+    "elements": [
+      {
+        "line": 2,
+        "name": "",
+        "description": "",
+        "type": "background",
+        "keyword": "Background",
+        "steps": [
+          {
+            "result": {
+              "status": "undefined"
+            },
+            "line": 3,
+            "name": "User launch the Browser",
+            "match": {},
+            "keyword": "Given "
+          }
+        ]
+      },
+      {
+        "start_timestamp": "2026-03-01T16:50:43.366Z",
+        "line": 5,
+        "name": "User Enter the emailiD and invalid Password in map",
+        "description": "",
+        "id": "to-validate-the-multiple-datatable-login-function;user-enter-the-emailid-and-invalid-password-in-map",
+        "type": "scenario",
+        "keyword": "Scenario",
+        "steps": [
+          {
+            "result": {
+              "status": "undefined"
+            },
+            "line": 6,
+            "name": "User enter the data email and password",
+            "match": {},
+            "rows": [
+              {
+                "cells": [
+                  "Username",
+                  "Arafa123"
+                ]
+              },
+              {
+                "cells": [
+                  "password",
+                  "234544"
+                ]
+              },
+              {
+                "cells": [
+                  "email",
+                  "selenium123"
+                ]
+              }
+            ],
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "status": "undefined"
+            },
+            "line": 11,
+            "name": "User Click the login button",
+            "match": {},
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "status": "undefined"
+            },
+            "line": 12,
+            "name": "User should be in invalid Credential page",
+            "match": {},
+            "keyword": "Then "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@data3"
+          }
+        ]
+      }
+    ],
+    "name": "To validate the Multiple Datatable Login function",
+    "description": "",
+    "id": "to-validate-the-multiple-datatable-login-function",
+    "keyword": "Feature",
+    "uri": "file:src/test/resources/FeatureFileFolder/DataTableMap.feature",
+    "tags": []
+  }
+]
